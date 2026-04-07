@@ -1,0 +1,129 @@
+[
+  {
+    "id": "full-stack",
+    "name": "Full Stack Development",
+    "description": "End-to-end web and mobile application development using modern frameworks and best practices. We build scalable, maintainable systems that drive business growth.",
+    "shortDescription": "Modern web & mobile applications",
+    "iconType": "code",
+    "technologies": [
+      "React",
+      "Next.js",
+      "Node.js",
+      "Python",
+      "TypeScript",
+      "GraphQL"
+    ],
+    "useCases": [
+      "Enterprise web applications",
+      "Progressive web apps",
+      "API development",
+      "Microservices architecture"
+    ],
+    "orderIndex": 1,
+    "featured": true
+  },
+  {
+    "id": "ai-chatbots",
+    "name": "AI Chatbots",
+    "description": "Intelligent conversational agents powered by OpenAI and custom LLM models. We build chatbots that understand context, maintain memory, and provide accurate, helpful responses.",
+    "shortDescription": "Intelligent conversational AI",
+    "iconType": "chat",
+    "technologies": [
+      "OpenAI Agents SDK",
+      "LangChain",
+      "RAG",
+      "Vector Databases",
+      "GPT-4"
+    ],
+    "useCases": [
+      "Customer support automation",
+      "Internal knowledge assistants",
+      "Sales qualification bots",
+      "Document Q&A systems"
+    ],
+    "orderIndex": 2,
+    "featured": true
+  },
+  {
+    "id": "vision-ai",
+    "name": "Vision AI",
+    "description": "Computer vision solutions for image recognition, object detection, and visual analysis. Transform visual data into actionable insights.",
+    "shortDescription": "Computer vision & image analysis",
+    "iconType": "eye",
+    "technologies": [
+      "OpenCV",
+      "TensorFlow",
+      "PyTorch",
+      "YOLO",
+      "Vision Transformers"
+    ],
+    "useCases": [
+      "Quality inspection",
+      "Face recognition",
+      "Document processing",
+      "Anomaly detection"
+    ],
+    "orderIndex": 3,
+    "featured": true
+  },
+  {
+    "id": "ai-integration",
+    "name": "AI Integration",
+    "description": "Seamlessly integrate AI capabilities into your existing systems. We connect LLMs, vision models, and custom AI solutions to your workflows.",
+    "shortDescription": "Connect AI to your systems",
+    "iconType": "integration",
+    "technologies": ["API Design", "Webhooks", "Event Streaming", "ETL"],
+    "useCases": [
+      "CRM AI augmentation",
+      "Workflow automation",
+      "Data enrichment",
+      "Predictive analytics"
+    ],
+    "orderIndex": 4,
+    "featured": false
+  },
+  {
+    "id": "cloud",
+    "name": "Cloud Solutions",
+    "description": "Cloud infrastructure design, deployment, and optimization across AWS, Azure, and GCP. Build reliable, scalable, cost-effective cloud systems.",
+    "shortDescription": "AWS, Azure, GCP infrastructure",
+    "iconType": "cloud",
+    "technologies": [
+      "AWS",
+      "Azure",
+      "GCP",
+      "Kubernetes",
+      "Terraform",
+      "Docker"
+    ],
+    "useCases": [
+      "Cloud migration",
+      "Infrastructure as Code",
+      "Container orchestration",
+      "Serverless architecture"
+    ],
+    "orderIndex": 5,
+    "featured": false
+  },
+  {
+    "id": "automation",
+    "name": "Automation Systems",
+    "description": "Business process automation and workflow optimization. Eliminate repetitive tasks and improve operational efficiency with intelligent automation.",
+    "shortDescription": "Process automation & optimization",
+    "iconType": "automation",
+    "technologies": [
+      "Python",
+      "Apache Airflow",
+      "RPA",
+      "API Orchestration"
+    ],
+    "useCases": [
+      "Data pipeline automation",
+      "Report generation",
+      "System integration",
+      "Scheduled workflows"
+    ],
+    "orderIndex": 6,
+    "featured": false
+  }
+]

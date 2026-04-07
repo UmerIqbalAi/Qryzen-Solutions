@@ -1,55 +1,68 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+# Qryzen Solutions Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Performance Optimization (NON-NEGOTIABLE)
+All 3D scenes and animations must achieve 60 FPS (or higher) on target devices. Use React Three Fiber's `<Suspense>` and `@react-three/drei`'s performance utilities. Implement LOD (Level of Detail) for complex geometries, frustum culling for off-screen objects, and optimize shadow maps. Lazy-load all heavy 3D assets and WebGL contexts. No heavy shaders without GPU profiling approval. Prefer CSS transforms over DOM manipulation for 2D animations on the same page as 3D scenes.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+**Rationale**: 3D websites require exceptional performance to maintain user experience and prevent motion sickness. Target market includes enterprise users with high standards.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### II. SEO-First Development
+All pages must be fully server-side rendered (SSR) or statically generated (SSG) where possible. 3D components must use React Three Fiber's `<Canvas>` inside `<Suspense>` with proper fallback states. Ensure all critical content (text, images, CTAs) is visible to crawlers without JavaScript. Use `next/head` for metadata, `next/image` for optimized images. Generate sitemap.xml and robots.txt automatically. No route should require client-only rendering.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+**Rationale**: Company positioning as global-level enterprise requires maximum SEO visibility and accessibility for B2B discovery.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### III. Design System Compliance (NEON GREEN ACCENT #00ff88)
+Strict adherence to brand identity: pure white backgrounds (#ffffff), soft black text (#0a0a0a), neon green accents (#00ff88 - primary) with 85% saturation maximum. Typography: Clean modern sans-serif (system stack). No additional colors without stakeholder approval. 3D scenes respect this palette - emissive materials use only neon green or white. Maintain 4.5:1 contrast ratio minimum.
 
-### [PRINCIPLE_6_NAME]
+**Rationale**: Brand differentiation in competitive AI/Cloud market requires visual consistency across all touchpoints.
 
+### IV. 3D Experience Quality Standards
+All 3D scenes must degrade gracefully on devices where WebGL is unsupported (show 2D fallbacks). Animations prioritize user comfort: avoid rapid camera movements, provide options to reduce motion. Implement proper cleanup in `useFrame` and `useEffect` cleanup functions. All 3D interactions require user consent (hover, click). Preload critical 3D assets for smoother experience. Use `@react-three/drei`'s `<Preload>` component.
 
-[PRINCIPLE__DESCRIPTION]
+**Rationale**: Enterprise clients expect professional, accessible experiences that work across all device configurations and respect user accessibility needs.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+### V. Testing for Interactive Components
+All 3D interactive elements require visual regression testing via Percy or Chromatic. Unit test component logic with Jest + React Testing Library. Test touch interactions on mobile devices. Performance testing required: Lighthouse score ≥90 on all pages, First Contentful Paint <2.5s, Time to Interactive <3.5s. Test across Chrome, Firefox, Safari, Edge (desktop and mobile).
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+**Rationale**: 3D web experiences have many failure modes across browsers and devices. Automated testing catches regressions before they reach production.
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+### VI. Code Quality & Clean Architecture
+Follow Next.js App Router conventions strictly. No pages in `pages/` directory (legacy routing prohibited). All 3D components live in `src/components/3d/` with `.3d.tsx` suffix. Reusable utility functions in `src/lib/`. TypeScript strict mode enabled - no `any` types. ESLint errors fail builds. Pre-commit hooks run tests and linting. Component file size should not exceed 250 lines (extract sub-components).
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+**Rationale**: Maintainability critical for long-lived marketing website. Clean separation allows designers to work on 3D components independently from business logic.
+
+## 3D & Animation Standards
+
+- **React Three Fiber**: Must use `@react-three/fiber@^8.x` and `@react-three/drei@^9.x`
+- **Animation Libraries**: Framer Motion for DOM animations, GSAP for scroll-sync (no conflicting animations with R3F)
+- **Asset Management**: All 3D models, textures, and HDR environments stored in `public/3d-assets/`, format: `glb` for models, `webp` for textures
+- **Performance Budget**: Total 3D asset size per page ≤5MB, total JavaScript bundle ≤400KB gzipped
+- **Accessibility**: All animations respect `prefers-reduced-motion`, provide pause/play controls for continuous animations
+- **Mobile Optimization**: Disable complex particle systems on mobile (≤768px width), show simplified versions
+
+## Development Workflow
+
+1. **Design First**: Create visual mockups in Figma for all pages, get stakeholder approval before coding
+2. **Performance Planning**: Budget frame time for each 3D scene (16.67ms/frame target)
+3. **Red-Green-Refactor**: For all interactive features, write failing tests first
+4. **PR Requirements**:
+   - Lighthouse CI score ≥90 (all categories)
+   - Visual regression tests pass
+   - Performance metrics meet budget
+   - Design team approves visual changes
+   - Mobile responsiveness verified (Chrome DevTools)
+5. **Staging Review**: All features deployed to preview URL for stakeholder review before merging to main
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution governs all Qryzen Solutions website development. Amendments require:
+1. Proposal with technical justification explaining why current principle is inadequate
+2. Impact analysis on existing codebase and SEO performance
+3. Approval from both technical lead and design director
+4. Documentation update and team training session
+5. Phased rollout with monitoring
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+All PRs must include "Constitution Check" section verifying compliance with all relevant principles. Non-compliance blocks merge unless exception is approved by project owner.
+
+**Version**: 1.0.0 | **Ratified**: 2026-01-21 | **Last Amended**: 2026-01-21

@@ -1,0 +1,53 @@
+{
+  "name": "qryzen-website",
+  "version": "1.0.0",
+  "description": "Qryzen Solutions - Enterprise AI & Full Stack Company Website with 3D Interactions",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:visual": "echo 'Visual regression tests - configure Chromatic/Percy'",
+    "test:lighthouse": "lhci autorun"
+  },
+  "dependencies": {
+    "next": "^14.2.0",
+    "react": "^18.3.0",
+    "react-dom": "^18.3.0",
+    "@react-three/fiber": "^8.16.0",
+    "@react-three/drei": "^9.105.0",
+    "three": "^0.163.0",
+    "framer-motion": "^11.0.0",
+    "gsap": "^3.12.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.0",
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "@types/three": "^0.163.0",
+    "typescript": "^5.4.0",
+    "tailwindcss": "^3.4.0",
+    "postcss": "^8.4.0",
+    "autoprefixer": "^10.4.0",
+    "eslint": "^8.57.0",
+    "eslint-config-next": "^14.2.0",
+    "prettier": "^3.2.0",
+    "@testing-library/react": "^14.2.0",
+    "@testing-library/jest-dom": "^6.4.0",
+    "jest": "^29.7.0",
+    "jest-environment-jsdom": "^29.7.0",
+    "@lhci/cli": "^0.13.0"
+  },
+  "keywords": [
+    "next.js",
+    "react",
+    "three.js",
+    "3d",
+    "corporate-website"
+  ],
+  "author": "Qryzen Solutions",
+  "license": "UNLICENSED"
+}

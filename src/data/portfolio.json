@@ -1,0 +1,62 @@
+[
+  {
+    "id": "enterprise-crm",
+    "title": "Enterprise CRM with AI Assistant",
+    "description": "Built a comprehensive CRM system with integrated AI chatbot for automated customer support and lead qualification. Reduced support tickets by 60%.",
+    "services": ["full-stack", "ai-chatbots", "cloud"],
+    "technologies": [
+      "Next.js",
+      "OpenAI",
+      "PostgreSQL",
+      "AWS",
+      "TypeScript"
+    ],
+    "outcomes": [
+      "60% reduction in support tickets",
+      "3x faster lead qualification",
+      "99.9% uptime"
+    ],
+    "startDate": "2025-03-01",
+    "endDate": "2025-08-15",
+    "featuredImage": "/images/portfolio/enterprise-crm.jpg",
+    "featured": true
+  },
+  {
+    "id": "vision-quality-control",
+    "title": "Manufacturing Quality Control System",
+    "description": "Computer vision system for automated defect detection in manufacturing. Achieved 98% accuracy in identifying product defects.",
+    "services": ["vision-ai", "automation"],
+    "technologies": ["Python", "TensorFlow", "OpenCV", "FastAPI", "Docker"],
+    "outcomes": [
+      "98% defect detection accuracy",
+      "80% reduction in manual inspection time",
+      "ROI achieved in 6 months"
+    ],
+    "startDate": "2025-01-10",
+    "endDate": "2025-06-30",
+    "featuredImage": "/images/portfolio/vision-qc.jpg",
+    "featured": true
+  },
+  {
+    "id": "document-intelligence",
+    "title": "Document Intelligence Platform",
+    "description": "AI-powered document processing system using RAG and vision models to extract, classify, and answer questions from unstructured documents.",
+    "services": ["ai-chatbots", "vision-ai", "ai-integration"],
+    "technologies": [
+      "LangChain",
+      "OpenAI",
+      "Pinecone",
+      "Tesseract OCR",
+      "FastAPI"
+    ],
+    "outcomes": [
+      "10x faster document processing",
+      "95% extraction accuracy",
+      "Processed 500K+ documents"
+    ],
+    "startDate": "2024-09-01",
+    "endDate": "2025-02-20",
+    "featuredImage": "/images/portfolio/document-intelligence.jpg",
+    "featured": true
+  }
+]

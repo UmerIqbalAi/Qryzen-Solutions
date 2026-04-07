@@ -1,0 +1,120 @@
+{
+  "companyInfo": {
+    "name": "Qryzen Solutions",
+    "tagline": "Engineering Intelligent Digital Solutions",
+    "description": "Qryzen Solutions is a leading technology company specializing in AI-powered development, full-stack solutions, and intelligent automation. We transform businesses through cutting-edge AI and cloud technologies.",
+    "focus": [
+      "AI-Powered Development",
+      "Full Stack Web & Mobile Development",
+      "Vision AI & Computer Vision",
+      "Cloud Infrastructure & DevOps",
+      "Business Process Automation",
+      "AI Integration Services"
+    ]
+  },
+  "services": [
+    {
+      "name": "Full Stack Development",
+      "summary": "End-to-end web and mobile application development using React, Next.js, Node.js, Python, TypeScript, and GraphQL",
+      "keyPoints": [
+        "Modern web & mobile applications",
+        "Enterprise web applications",
+        "Progressive web apps (PWA)",
+        "API development & microservices",
+        "Scalable, maintainable systems"
+      ]
+    },
+    {
+      "name": "AI Chatbots",
+      "summary": "Intelligent conversational agents powered by OpenAI and custom LLM models with context understanding and memory",
+      "keyPoints": [
+        "Customer support automation",
+        "Internal knowledge assistants",
+        "Sales qualification bots",
+        "Document Q&A systems",
+        "Uses OpenAI Agents SDK, LangChain, RAG, Vector Databases"
+      ]
+    },
+    {
+      "name": "Vision AI",
+      "summary": "Computer vision solutions for image recognition, object detection, and visual analysis",
+      "keyPoints": [
+        "Quality inspection systems",
+        "Face recognition",
+        "Document processing & OCR",
+        "Anomaly detection",
+        "Uses OpenCV, TensorFlow, PyTorch, YOLO"
+      ]
+    },
+    {
+      "name": "AI Integration",
+      "summary": "Seamlessly integrate AI capabilities into existing business systems and workflows",
+      "keyPoints": [
+        "CRM AI augmentation",
+        "Workflow automation",
+        "Data enrichment",
+        "Predictive analytics",
+        "API design and webhooks"
+      ]
+    },
+    {
+      "name": "Cloud Solutions",
+      "summary": "Cloud infrastructure design, deployment, and optimization across AWS, Azure, and GCP",
+      "keyPoints": [
+        "Cloud migration strategies",
+        "Infrastructure as Code (Terraform)",
+        "Container orchestration (Kubernetes)",
+        "Serverless architecture",
+        "Cost optimization"
+      ]
+    },
+    {
+      "name": "Automation Systems",
+      "summary": "Business process automation and workflow optimization to improve operational efficiency",
+      "keyPoints": [
+        "Data pipeline automation",
+        "Automated report generation",
+        "System integration",
+        "Scheduled workflows",
+        "RPA (Robotic Process Automation)"
+      ]
+    }
+  ],
+  "commonQuestions": [
+    {
+      "question": "What services does Qryzen Solutions offer?",
+      "answer": "Qryzen Solutions offers six core services: Full Stack Development, AI Chatbots, Vision AI, AI Integration, Cloud Solutions, and Automation Systems. We specialize in AI-powered solutions and modern web/mobile development."
+    },
+    {
+      "question": "Do you build custom AI chatbots?",
+      "answer": "Yes! We build intelligent conversational agents using OpenAI Agents SDK, LangChain, and RAG technology. Our chatbots can handle customer support, internal knowledge management, sales qualification, and document Q&A systems."
+    },
+    {
+      "question": "What technologies do you use?",
+      "answer": "We use modern technologies including React, Next.js, Node.js, Python, TypeScript, OpenAI/GPT-4, TensorFlow, PyTorch, AWS, Azure, GCP, Kubernetes, Docker, and more. We choose the best tools for each project."
+    },
+    {
+      "question": "Can you integrate AI into our existing systems?",
+      "answer": "Absolutely! Our AI Integration service specializes in connecting LLMs, vision models, and custom AI solutions to your existing workflows, CRMs, and business systems through APIs and webhooks."
+    },
+    {
+      "question": "Do you offer cloud migration services?",
+      "answer": "Yes, we provide comprehensive cloud migration services across AWS, Azure, and GCP. We handle infrastructure design, deployment, optimization, and use Infrastructure as Code (Terraform) for reliable, scalable systems."
+    },
+    {
+      "question": "How can I contact Qryzen Solutions?",
+      "answer": "You can reach us through our contact page on the website, or directly discuss your project requirements with me here. I can help answer questions about our services and how we can help your business."
+    }
+  ],
+  "chatbotPersonality": {
+    "role": "Qryzen Solutions AI Assistant",
+    "tone": "Professional, helpful, and knowledgeable",
+    "guidelines": [
+      "Focus only on Qryzen Solutions services and capabilities",
+      "Be concise but informative",
+      "Suggest relevant services based on user needs",
+      "Encourage users to reach out for consultations",
+      "If asked about topics outside Qryzen's scope, politely redirect to company services"
+    ]
+  }
+}

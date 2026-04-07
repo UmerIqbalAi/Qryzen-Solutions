@@ -1,0 +1,60 @@
+[
+  {
+    "id": "senior-fullstack",
+    "title": "Senior Full Stack Engineer",
+    "department": "Engineering",
+    "location": "Remote",
+    "type": "Full-time",
+    "experience": "Senior",
+    "requirements": [
+      "5+ years experience with React and Node.js",
+      "Strong TypeScript skills",
+      "Experience with Next.js and modern web frameworks",
+      "Cloud platform experience (AWS/Azure/GCP)",
+      "Excellent communication skills"
+    ],
+    "responsibilities": [
+      "Build and maintain enterprise web applications",
+      "Collaborate with AI team on integrations",
+      "Mentor junior developers",
+      "Participate in architecture decisions"
+    ],
+    "benefits": [
+      "Competitive salary",
+      "Remote-first culture",
+      "Health insurance",
+      "Professional development budget"
+    ],
+    "postedDate": "2026-01-15",
+    "isActive": true
+  },
+  {
+    "id": "ml-engineer",
+    "title": "Machine Learning Engineer",
+    "department": "AI/ML",
+    "location": "Remote",
+    "type": "Full-time",
+    "experience": "Mid to Senior",
+    "requirements": [
+      "3+ years experience with ML/AI development",
+      "Strong Python and ML framework knowledge (TensorFlow/PyTorch)",
+      "Experience with LLMs and RAG systems",
+      "Familiarity with OpenAI API and LangChain",
+      "Understanding of vector databases"
+    ],
+    "responsibilities": [
+      "Design and implement AI solutions",
+      "Fine-tune and deploy LLM models",
+      "Build RAG and agent-based systems",
+      "Optimize model performance"
+    ],
+    "benefits": [
+      "Competitive salary",
+      "Remote-first culture",
+      "Health insurance",
+      "Conference attendance"
+    ],
+    "postedDate": "2026-01-20",
+    "isActive": true
+  }
+]
